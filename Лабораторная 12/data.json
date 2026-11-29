@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "title": "Основная задача по Python",
+    "category": "Учеба",
+    "amount": 5,
+    "completed": true
+  },
+  {
+    "id": 2,
+    "title": "Дополнительная литература",
+    "category": "Чтение",
+    "amount": 2,
+    "completed": true
+  },
+  {
+    "id": 3,
+    "title": "Купить тетради",
+    "category": "Покупки",
+    "amount": 10,
+    "completed": false
+  },
+  {
+    "id": 4,
+    "title": "Купить тетради",
+    "category": "Покупки",
+    "amount": 10,
+    "completed": false
+  }
+]
